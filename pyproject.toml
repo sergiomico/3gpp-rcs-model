@@ -1,7 +1,7 @@
 [project]
-name = "3gpp-rcs-model"
+name = "rcs-model-3gpp"
 version = "0.1.0"
-description = "Add your description here"
+description = "3GPP RCS Model implementation for RCS simulations"
 readme = "README.md"
 authors = [
     { name = "sergiomico", email = "sermiro@teleco.upv.es" }
